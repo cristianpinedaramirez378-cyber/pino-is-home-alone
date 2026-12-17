@@ -1,0 +1,83 @@
+﻿MI HABITACIÓN GAMER 3D
+======================
+
+Cómo jugar
+----------
+1. Haz doble clic en "JUGAR.bat" (o directamente en "index.html").
+2. Pulsa "ENTRAR EN LA HABITACIÓN".
+3. Muévete libremente por dentro del cuarto. No hace falta instalar nada
+   ni tener conexión a internet: todo funciona en el navegador.
+
+Controles
+---------
+- W A S D o flechas .... Moverse
+- Ratón ................ Mirar (el cursor queda bloqueado; pulsa Esc para pausar)
+- Shift ................ Correr
+- Esc .................. Pausa (sensibilidad ajustable y volver al inicio)
+- M .................... Activar / silenciar el sonido
+- F .................... Pantalla completa
+- H .................... Mostrar / ocultar la barra de ayuda
+- Táctil ............... Joystick izquierdo para moverse y arrastrar en la
+                         mitad derecha para mirar.
+Si el navegador no permite bloquear el cursor, el juego lo avisa: mantén
+pulsado el botón izquierdo del ratón y arrastra para mirar.
+
+Qué hay en la habitación
+------------------------
+- Setup gamer completo: escritorio de madera con iluminación RGB, triple
+  monitor (con pantallas animadas: juego de carreras, reproductor de música
+  y panel de sistema), teclado RGB, ratón, alfombrilla, altavoces, soporte
+  con auriculares, micrófono con brazo articulado, lata de energía, torre
+  con cristal templado, ventiladores RGB y componentes visibles, silla
+  gamer acolchada, estantes con plantas, libros, consola retro, trofeo,
+  figuras, neón "GAME ON" y pósters.
+- Armario empotrado con puertas de madera ranurada, espejo real con reflejo,
+  tiradores, iluminación superior y maleta/cajas encima.
+- Cama con cabecero acolchado, ropa de cama, manta, almohadas, mesita con
+  lámpara de seta, móvil y libros, luces hexagonales RGB en la pared.
+- Ventana de verdad a la calle: edificios con ventanas encendidas, valla
+  publicitaria de NOVA, rótulos de neón (RAMEN, HOTEL, BAR, ARCADE...),
+  farolas, coches en movimiento, peatones, lluvia, luna y estrellas.
+- Consola vintage con tocadiscos girando, lava lamp con burbujas animadas,
+  pósters, plantas, alfombra, ventilador de techo, focos, polvo en el aire...
+- Zona de estar: puff con mando, lámpara de pie, perchero con sudadera y
+  gorra, monopatín, mini nevera iluminada con latas, puerta con cartel
+  "EN PARTIDA", felpudo "RESPAWN", reloj de pared en hora real y espejo.
+
+El invitado de honor
+--------------------
+En la habitación te espera una visita muy especial, modelada en 3D a partir
+del vídeo que enviaste:
+- Rostro real tomado del vídeo (ojos marrones, cejas marcadas, nariz, boca,
+  lunares y expresión), con volumen 3D en nariz, mentón y pómulos.
+- Pelo corto castaño con flequillo peinado hacia delante y degradado lateral.
+- Traje azul rey con solapas, chaqueta abotonada, pantalón a medida y
+  zapatos de vestir.
+- Camisa blanca, corbata menta de lunares, pañuelo blanco en el bolsillo,
+  pin turquesa en la solapa y gemelos a juego en los puños vuelto.
+- Anillos de plata en los dedos, puro con brasa y ceniza, humo animado.
+- Respira, mueve la cabeza con calma y sostiene el puro en la mano.
+- En la pared, junto a los pósters, hay un retrato suyo enmarcado en oro con
+  su sonrisa (y sus brackets) y una placa que dice "INVITADO DE HONOR".
+- Puedes rodearlo, mirarlo de cerca y desde todos los lados; tiene colisión
+  para que no lo atravieses.
+
+Consejos
+--------
+- Usa Chrome, Edge o Firefox actualizados y activa la aceleración por
+  hardware si la imagen va lenta.
+- El juego recuerda la sensibilidad del ratón y el estado del sonido.
+- Para salir de la habitación, cierra la pestaña o pulsa Alt+F4.
+
+Archivos
+--------
+index.html .............. Página del juego
+css/style.css ........... Interfaz (inicio, HUD, pausa, táctil)
+js/three.min.js ......... Motor 3D Three.js (incluido, sin CDN)
+js/textures.js .......... Texturas procedurales de la habitación y la calle
+js/audio.js ............. Ambiente sonoro, música y pasos procedurales
+js/person_assets.js ..... Fotos del invitado incrustadas (funciona sin servidor)
+js/person.js ............ Modelo 3D y animación del invitado
+js/world.js ............. Construcción de la habitación y la ciudad
+js/game.js .............. Controles, cámara, colisiones y flujo del juego
+assets/ ................. Rostro y retrato originales usados para el invitado
